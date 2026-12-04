@@ -1,6 +1,15 @@
 {
-  "originHash" : "f6a102e2dac13c6d15911545b1e0142d7312b6ad25e680303f9a412676a71bff",
+  "originHash" : "bf7e8197f5e4273c1da94dc36ce4cc34b37a0b753bec662bbbb8c9f2e563ec53",
   "pins" : [
+    {
+      "identity" : "allez",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sashaweiss/allez.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "23a28464c7b481ef508326655c3e43433401cb87"
+      }
+    },
     {
       "identity" : "swift-argument-parser",
       "kind" : "remoteSourceControl",
@@ -24,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-system",
       "state" : {
-        "revision" : "869129b7bf4ecc57b97d0193ad29690ca2134750",
-        "version" : "1.8.1"
+        "revision" : "640e5755b5826f4437eaeedd366fd776737db62c",
+        "version" : "1.9.0"
       }
     }
   ],
